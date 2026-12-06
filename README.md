@@ -47,9 +47,9 @@
 
 <div align="center">
 
-<a href="https://github.com/The-Real-Virus/APILeakGuard"><img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=The-Real-Virus&repo=APILeakGuard&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9&icon_color=00FF66&border_color=1B3B2B" alt="APILeakGuard"/></a>
-<a href="https://github.com/The-Real-Virus/Windows-Traige"><img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=The-Real-Virus&repo=Windows-Traige&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9&icon_color=00FF66&border_color=1B3B2B" alt="Windows-Traige"/></a>
-<a href="https://github.com/The-Real-Virus/Firewall-Assistant"><img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=The-Real-Virus&repo=Firewall-Assistant&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9&icon_color=00FF66&border_color=1B3B2B" alt="Firewall-Assistant"/></a>
+<a href="https://github.com/The-Real-Virus/APILeakGuard"><img width="32%" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/pin-apileakguard.svg" alt="APILeakGuard"/></a>
+<a href="https://github.com/The-Real-Virus/Windows-Traige"><img width="32%" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/pin-windows-traige.svg" alt="Windows-Traige"/></a>
+<a href="https://github.com/The-Real-Virus/Firewall-Assistant"><img width="32%" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/pin-firewall-assistant.svg" alt="Firewall-Assistant"/></a>
 
 </div>
 
@@ -66,7 +66,7 @@
 
 <div align="center">
 
-<a href="https://github.com/The-Real-Virus/PhishShield"><img width="36%" src="https://github-readme-stats.vercel.app/api/pin/?username=The-Real-Virus&repo=PhishShield&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9&icon_color=00FF66&border_color=1B3B2B" alt="PhishShield"/></a>
+<a href="https://github.com/The-Real-Virus/PhishShield"><img width="36%" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/pin-phishshield.svg" alt="PhishShield"/></a>
 
 </div>
 
@@ -117,11 +117,11 @@
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=The-Real-Virus&show_icons=true&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9&icon_color=00FF66&border_color=1B3B2B&cache_seconds=86400" alt="GitHub Stats"/>
-<img height="150" src="https://streak-stats.demolab.com/?user=The-Real-Virus&background=0D1117&border=1B3B2B&stroke=1B3B2B&ring=00FF66&fire=00FF66&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF66&sideLabels=00FF66&dates=8B949E&cache_seconds=86400" alt="GitHub Streak"/>
+<img height="150" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/stats.svg" alt="GitHub Stats"/>
+<img height="150" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/streak.svg" alt="GitHub Streak"/>
 <br/>
-<img height="155" src="https://github-readme-activity-graph.vercel.app/graph?username=The-Real-Virus&bg_color=0D1117&color=00FF66&line=00E676&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Real-Virus&layout=compact&bg_color=0D1117&title_color=00FF66&text_color=C9D1D9&border_color=1B3B2B&cache_seconds=86400" alt="Top Languages"/>
+<img height="155" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/activity-graph.svg" alt="Contribution Activity Graph"/>
+<img height="155" src="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/top-langs.svg" alt="Top Languages"/>
 <br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/The-Real-Virus/The-Real-Virus/output/github-contribution-grid-snake-dark.svg"/>
