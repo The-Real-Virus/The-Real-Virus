@@ -70,10 +70,10 @@
 
 </div>
 
-**`PhishShield: Manifest V3-Optimized Client-Side Phishing Detection via Transpiled Random Forest Inference`**
-- **`Status:`** Under Review for Academic Publication *(Upcoming)*
-- **`Summary:`** Engineered Manifest V3-optimized client-side phishing detection via transpiled Random Forest inference to detect and block phishing attempts in real-time, accompanied by a research paper detailing client-side phishing detection mechanisms.
-- **`Links:`** [Repository](https://github.com/The-Real-Virus/PhishShield) · [ORCID](https://orcid.org/0009-0002-0989-9844)
+**`PhishShield: Manifest V3-optimized client-side phishing detection via transpiled random forest inference`**
+- **`Published:`** *Applied Soft Computing* (Elsevier)
+- **`Summary:`** Transpiles an offline-trained 16-feature Random Forest into 365 KB of zero-dependency JavaScript via `m2cgen` for local URL and DOM inspection inside Chrome Manifest V3 Service Workers. Achieves `0.60 ms` warm (`2.00 ms` cold) median inference latency, validated across 275k+ URLs, with multi-layer triage cutting false positives by `59.3%`.
+- **`Links:`** [Paper (DOI)](https://doi.org/10.1016/j.asoc.2026.116977) · [Free Access (50 Days)](https://www.sciencedirect.com/science/article/pii/S1568494626024257?dgcid=coauthor) · [Archive](https://doi.org/10.5281/zenodo.25033579) · [Repository](https://github.com/The-Real-Virus/PhishShield) · [ORCID](https://orcid.org/0009-0002-0989-9844)
 
 ---
 
